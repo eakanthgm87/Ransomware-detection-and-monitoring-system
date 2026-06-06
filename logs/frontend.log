@@ -1,0 +1,14 @@
+
+> vaultshield-frontend@1.0.0 dev
+> vite --host 0.0.0.0 --port 5173
+
+
+  VITE v5.4.21  ready in 120 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://172.17.37.209:5173/
+  ➜  Network: http://192.168.123.99:5173/
+  ➜  Network: http://172.19.0.1:5173/
+2:19:43 AM [vite] hmr update /src/components/RecoveryWizard.tsx
+2:20:10 AM [vite] hmr update /src/components/RecoveryWizard.tsx
+2:29:03 AM [vite] hmr update /src/components/RecoveryWizard.tsx

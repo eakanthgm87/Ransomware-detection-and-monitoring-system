@@ -1,0 +1,6 @@
+# VaultShield AutoGuard — Dependencies
+# Install: pip install -r requirements.txt
+
+watchdog>=4.0.0
+psutil>=5.9.0
+numpy>=1.24.0

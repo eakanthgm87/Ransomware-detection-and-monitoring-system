@@ -1,0 +1,14 @@
+{
+    "monitored_paths": ["/data", "/documents", "/backup"],
+    "recursive": true,
+    "buffer_duration_seconds": 3.0,
+    "threat_confidence_threshold": 0.85,
+    "max_recovery_workers": 8,
+    "audit_log_path": "logs/guardian_audit.jsonl",
+    "dry_run": false,
+    "cpu_limit_percent": 5.0,
+    "blocklist": ["ransomware_sim", "encrypt_all"],
+    "allowlist": ["python", "node", "code", "vim", "nano", "bash", "zsh", "git"],
+    "slack_webhook": "",
+    "discord_webhook": ""
+}

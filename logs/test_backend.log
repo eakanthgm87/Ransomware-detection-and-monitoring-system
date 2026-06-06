@@ -1,0 +1,585 @@
+[2026-05-09 20:21:43,999] INFO apps.guardian.autostart autostart.auto_bootstrap:51 — Guardian auto-bootstrap thread launched
+[2026-05-09 20:21:44,470] INFO apps.guardian.autostart autostart.auto_bootstrap:51 — Guardian auto-bootstrap thread launched
+[2026-05-09 20:21:44,654] INFO daphne.server server.run:120 — HTTP/2 support not enabled (install the http2 and tls Twisted extras)
+[2026-05-09 20:21:44,654] INFO daphne.server server.run:129 — Configuring endpoint tcp:port=8000:interface=0.0.0.0
+[2026-05-09 20:21:44,654] INFO daphne.server server.listen_success:160 — Listening on TCP address 0.0.0.0:8000
+[2026-05-09 20:21:45,480] INFO apps.orchestrator.consumers consumers.connect:40 — WebSocket client connected: specific..inmemory!QiGMyIMYQurV
+[2026-05-09 20:21:45,492] INFO apps.orchestrator.consumers consumers.connect:40 — WebSocket client connected: specific..inmemory!wReZgXEuEQoU
+[2026-05-09 20:21:46,999] INFO apps.guardian.autostart autostart._bootstrap_sequence:77 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:46,999] INFO apps.guardian.autostart autostart._bootstrap_sequence:78 —   GUARDIAN AUTO-BOOTSTRAP — STARTING
+[2026-05-09 20:21:46,999] INFO apps.guardian.autostart autostart._bootstrap_sequence:79 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,068] DEBUG apps.dag_vault.chunker chunker.__init__:103 — FastCDC init: min=2048 avg=8192 max=65536 mask_s=3fff mask_l=fff
+[2026-05-09 20:21:47,072] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:47,074] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:47,075] INFO apps.dag_vault.watcher watcher.start:217 — CDP watching: /home/bitslayer/standardnmit-backup/protected
+[2026-05-09 20:21:47,076] INFO apps.dag_vault.watcher watcher.start:223 — CDP watcher started for 1 directories
+[2026-05-09 20:21:47,078] INFO apps.threat_engine.analyzer analyzer.__init__:138 — BehavioralAnalyzer initialized
+[2026-05-09 20:21:47,079] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt
+[2026-05-09 20:21:47,080] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx
+[2026-05-09 20:21:47,081] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt
+[2026-05-09 20:21:47,081] INFO apps.dag_vault.watcher watcher._plant_canaries:384 — Planted 3 canary files across 1 directories
+[2026-05-09 20:21:47,081] INFO apps.guardian.autostart autostart._step_1_start_watcher:124 — [Step 1] ✅ CDP Watcher started on: ['/home/bitslayer/standardnmit-backup/protected']
+[2026-05-09 20:21:47,081] DEBUG apps.dag_vault.chunker chunker.__init__:103 — FastCDC init: min=2048 avg=8192 max=65536 mask_s=3fff mask_l=fff
+[2026-05-09 20:21:47,081] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=b75e2aeba03f6a2ba1316515fc25b29f port=9000
+[2026-05-09 20:21:47,092] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt: 1 chunks distributed (hash=16fcecf6cfad380d)
+[2026-05-09 20:21:47,099] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/!!!READ_ME_TO_RECOVER!!!.txt: 1 chunks distributed (hash=8e944387df09b596)
+[2026-05-09 20:21:47,105] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_0NPK.xlsx: 1 chunks distributed (hash=2be245e0f0cd17a5)
+[2026-05-09 20:21:47,116] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/HOW_TO_DECRYPT_FILES.html: 2 chunks distributed (hash=7d29615bc4707c2f)
+[2026-05-09 20:21:47,121] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt: 1 chunks distributed (hash=4ab483c7e4cbd75b)
+[2026-05-09 20:21:47,126] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_Z5JA.txt: 1 chunks distributed (hash=de49fcc7a0dfc436)
+[2026-05-09 20:21:47,131] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_MZNM.xlsx: 1 chunks distributed (hash=3b93e99349ca654c)
+[2026-05-09 20:21:47,139] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx: 1 chunks distributed (hash=a47f637fee0fc849)
+[2026-05-09 20:21:47,144] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_2I62.csv: 1 chunks distributed (hash=8125e5afdaa787d1)
+[2026-05-09 20:21:47,149] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_RQPN.xlsx: 1 chunks distributed (hash=92416ede0e3a29df)
+[2026-05-09 20:21:47,155] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_OMMY.docx: 1 chunks distributed (hash=afbdf7af41bf540d)
+[2026-05-09 20:21:47,160] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_2F09.xlsx: 1 chunks distributed (hash=ff32f45028e67ddb)
+[2026-05-09 20:21:47,164] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt: 1 chunks distributed (hash=317ba591e77521a2)
+[2026-05-09 20:21:47,169] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_BNX4.xlsx: 1 chunks distributed (hash=f80b2958d36c313c)
+[2026-05-09 20:21:47,174] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/test_doc.txt: 1 chunks distributed (hash=e1c460839afeba03)
+[2026-05-09 20:21:47,182] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_K518.xlsx: 1 chunks distributed (hash=ee6f2c4015fe0440)
+[2026-05-09 20:21:47,188] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_3EES.pdf: 1 chunks distributed (hash=f3b32b2c4245b284)
+[2026-05-09 20:21:47,193] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt.LOCKED: 1 chunks distributed (hash=88cd4f05dd366d9a)
+[2026-05-09 20:21:47,197] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_61ID.xlsx: 1 chunks distributed (hash=81c8eea8d269d5fe)
+[2026-05-09 20:21:47,201] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_S9FJ.csv: 1 chunks distributed (hash=3339a57a09af262e)
+[2026-05-09 20:21:47,206] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/patient_records.csv: 1 chunks distributed (hash=90252d1c29c4baf2)
+[2026-05-09 20:21:47,210] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_D688.pdf: 1 chunks distributed (hash=8ae4e7aa702c15fb)
+[2026-05-09 20:21:47,215] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_7QZ7.csv: 1 chunks distributed (hash=ab0e54a96fe5dbc6)
+[2026-05-09 20:21:47,220] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_VLVU.txt: 1 chunks distributed (hash=22b4ebe51ddc79ee)
+[2026-05-09 20:21:47,226] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_HIPL.pdf: 1 chunks distributed (hash=8cb7fa10f5f2d9df)
+[2026-05-09 20:21:47,231] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Budget_2024_B599.csv: 1 chunks distributed (hash=09a9ccb8902a19dc)
+[2026-05-09 20:21:47,237] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt: 1 chunks distributed (hash=2c0b62c1c12b1a06)
+[2026-05-09 20:21:47,241] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/employee_data.csv: 1 chunks distributed (hash=a620e68fac2ead13)
+[2026-05-09 20:21:47,245] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG9S.csv: 1 chunks distributed (hash=dda7e7bf61957705)
+[2026-05-09 20:21:47,249] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_R5XA.xlsx: 1 chunks distributed (hash=93b7360ffd20af48)
+[2026-05-09 20:21:47,254] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_5DQ1.txt: 1 chunks distributed (hash=6d00842af9aedc22)
+[2026-05-09 20:21:47,259] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/project_roadmap.md: 1 chunks distributed (hash=c55b29d1ad5dd055)
+[2026-05-09 20:21:47,265] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Budget_2024_OGMR.xlsx: 1 chunks distributed (hash=86b103f7dad7e6c7)
+[2026-05-09 20:21:47,270] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt.LOCKED: 1 chunks distributed (hash=8e4263cd09421d0a)
+[2026-05-09 20:21:47,275] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_9FIB.docx: 1 chunks distributed (hash=655c4b5cfc7990f9)
+[2026-05-09 20:21:47,279] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_54XI.pdf: 1 chunks distributed (hash=6d239831d23992f0)
+[2026-05-09 20:21:47,284] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_TEVA.csv: 1 chunks distributed (hash=f8eea693de231e6d)
+[2026-05-09 20:21:47,289] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_PP9H.txt: 1 chunks distributed (hash=ef2a469dfb945c52)
+[2026-05-09 20:21:47,295] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_6ZFF.xlsx: 1 chunks distributed (hash=b25985c2b1800746)
+[2026-05-09 20:21:47,300] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_K0FD.xlsx: 1 chunks distributed (hash=bdfc7a107f6cbaa1)
+[2026-05-09 20:21:47,305] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Client_List_Y8CA.pdf: 1 chunks distributed (hash=7f12d8593f8fd5c8)
+[2026-05-09 20:21:47,309] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG35.txt: 1 chunks distributed (hash=563d65546f7447e7)
+[2026-05-09 20:21:47,318] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_EHB1.pdf: 1 chunks distributed (hash=77e08c68ae45b247)
+[2026-05-09 20:21:47,324] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Client_List_ORP5.pdf: 1 chunks distributed (hash=81c46642eeba8b1f)
+[2026-05-09 20:21:47,334] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/encrypted_data.bin: 1 chunks distributed (hash=1802c9b285ab39fb)
+[2026-05-09 20:21:47,338] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_940O.csv: 1 chunks distributed (hash=e2f28862893f02bc)
+[2026-05-09 20:21:47,343] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_ML5C.docx: 1 chunks distributed (hash=0101524f416d12e9)
+[2026-05-09 20:21:47,347] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Z2QP.pdf: 1 chunks distributed (hash=b647ebc1d6213686)
+[2026-05-09 20:21:47,353] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_BTGU.docx: 1 chunks distributed (hash=c8cb6762274f3dc8)
+[2026-05-09 20:21:47,358] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_PWJ7.txt: 1 chunks distributed (hash=3c6ea403d68bfdc3)
+[2026-05-09 20:21:47,363] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_ZHV1.xlsx: 1 chunks distributed (hash=df4d47de10d4a165)
+[2026-05-09 20:21:47,367] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_EDC6.docx: 1 chunks distributed (hash=8769f9f24c7ec4c1)
+[2026-05-09 20:21:47,372] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/project_roadmap.md.LOCKED: 1 chunks distributed (hash=7649d00ddadc60dc)
+[2026-05-09 20:21:47,377] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_GJMK.csv: 1 chunks distributed (hash=e8a8ecba78523726)
+[2026-05-09 20:21:47,382] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/patient_records.csv.LOCKED: 1 chunks distributed (hash=8fb5414058c47be5)
+[2026-05-09 20:21:47,382] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/financial_report.txt: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,387] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/revil_payload.bin: 1 chunks distributed (hash=6b9bd13b07c5e77c)
+[2026-05-09 20:21:47,391] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/lockbit_payload.bin: 1 chunks distributed (hash=cd0fb5828fff2dca)
+[2026-05-09 20:21:47,396] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/packed_malware.exe: 1 chunks distributed (hash=41b0d6cca917b4fa)
+[2026-05-09 20:21:47,402] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/wannacry_payload.bin: 1 chunks distributed (hash=5e2be116de4021ca)
+[2026-05-09 20:21:47,407] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/clean_document.txt: 1 chunks distributed (hash=9cb97879eec5db57)
+[2026-05-09 20:21:47,411] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/polyglot_dropper.bin: 1 chunks distributed (hash=c203becfdf230850)
+[2026-05-09 20:21:47,415] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/ransom_note.txt: 1 chunks distributed (hash=bed4a3e6519ecaac)
+[2026-05-09 20:21:47,415] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/test.exe: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,416] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/poly.bin: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,416] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/lb.bin: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,416] INFO apps.guardian.p2p_store p2p_store.store_folder:84 — P2P store complete: 66 files, 63 chunks in 0.3s
+[2026-05-09 20:21:47,416] INFO apps.guardian.autostart autostart._step_2_p2p_store:154 — [Step 2] ✅ P2P Store complete: 66 files, 63 chunks distributed
+[2026-05-09 20:21:47,430] INFO apps.guardian.autostart autostart._step_3_seed_threats:218 — [Step 3] ✅ Threat scan complete: 39 events seeded into pipeline
+[2026-05-09 20:21:47,437] CRITICAL apps.guardian.daemon daemon.start:231 — ═══ VAULTSHIELD GUARDIAN STARTING ═══
+[2026-05-09 20:21:47,437] INFO apps.guardian.autostart autostart._step_4_start_guardian:376 — [Step 4] ✅ Guardian daemon started (dry_run=True)
+[2026-05-09 20:21:47,437] INFO apps.guardian.autostart autostart._bootstrap_sequence:90 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,437] INFO apps.guardian.autostart autostart._bootstrap_sequence:91 —   GUARDIAN AUTO-BOOTSTRAP — COMPLETE
+[2026-05-09 20:21:47,437] INFO apps.guardian.autostart autostart._bootstrap_sequence:92 —   All subsystems running autonomously.
+[2026-05-09 20:21:47,437] INFO apps.guardian.autostart autostart._bootstrap_sequence:93 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,440] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Employee_Records_ZPFX.pdf
+[2026-05-09 20:21:47,441] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Invoice_ZDB7.csv
+[2026-05-09 20:21:47,441] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_WDIT.docx
+[2026-05-09 20:21:47,441] INFO apps.guardian.daemon daemon.start:249 — MONITORING: /home/bitslayer/standardnmit-backup/protected (recursive=True)
+[2026-05-09 20:21:47,444] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [INFO] status — Guardian Daemon Started
+[2026-05-09 20:21:47,444] CRITICAL apps.guardian.daemon daemon.start:270 — ═══ GUARDIAN ACTIVE — Monitoring 1 paths ═══
+[2026-05-09 20:21:47,470] INFO apps.guardian.autostart autostart._bootstrap_sequence:77 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,470] INFO apps.guardian.autostart autostart._bootstrap_sequence:78 —   GUARDIAN AUTO-BOOTSTRAP — STARTING
+[2026-05-09 20:21:47,470] INFO apps.guardian.autostart autostart._bootstrap_sequence:79 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,471] DEBUG apps.dag_vault.chunker chunker.__init__:103 — FastCDC init: min=2048 avg=8192 max=65536 mask_s=3fff mask_l=fff
+[2026-05-09 20:21:47,475] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:47,477] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:47,478] INFO apps.dag_vault.watcher watcher.start:217 — CDP watching: /home/bitslayer/standardnmit-backup/protected
+[2026-05-09 20:21:47,479] INFO apps.dag_vault.watcher watcher.start:223 — CDP watcher started for 1 directories
+[2026-05-09 20:21:47,479] INFO apps.threat_engine.analyzer analyzer.__init__:138 — BehavioralAnalyzer initialized
+[2026-05-09 20:21:47,479] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf
+[2026-05-09 20:21:47,481] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx
+[2026-05-09 20:21:47,481] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf
+[2026-05-09 20:21:47,481] INFO apps.dag_vault.watcher watcher._plant_canaries:384 — Planted 3 canary files across 1 directories
+[2026-05-09 20:21:47,481] INFO apps.guardian.autostart autostart._step_1_start_watcher:124 — [Step 1] ✅ CDP Watcher started on: ['/home/bitslayer/standardnmit-backup/protected']
+[2026-05-09 20:21:47,482] DEBUG apps.dag_vault.chunker chunker.__init__:103 — FastCDC init: min=2048 avg=8192 max=65536 mask_s=3fff mask_l=fff
+[2026-05-09 20:21:47,482] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=5e72619f6e12a27b93fad2f3736cd402 port=9000
+[2026-05-09 20:21:47,491] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_WDIT.docx: 1 chunks distributed (hash=a17f2de2e921eacb)
+[2026-05-09 20:21:47,496] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf: 1 chunks distributed (hash=03e90b8eb238affc)
+[2026-05-09 20:21:47,500] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt: 1 chunks distributed (hash=16fcecf6cfad380d)
+[2026-05-09 20:21:47,506] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/!!!READ_ME_TO_RECOVER!!!.txt: 1 chunks distributed (hash=8e944387df09b596)
+[2026-05-09 20:21:47,511] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_0NPK.xlsx: 1 chunks distributed (hash=2be245e0f0cd17a5)
+[2026-05-09 20:21:47,522] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/HOW_TO_DECRYPT_FILES.html: 2 chunks distributed (hash=7d29615bc4707c2f)
+[2026-05-09 20:21:47,527] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt: 1 chunks distributed (hash=4ab483c7e4cbd75b)
+[2026-05-09 20:21:47,532] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_Z5JA.txt: 1 chunks distributed (hash=de49fcc7a0dfc436)
+[2026-05-09 20:21:47,537] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_MZNM.xlsx: 1 chunks distributed (hash=3b93e99349ca654c)
+[2026-05-09 20:21:47,544] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx: 1 chunks distributed (hash=a47f637fee0fc849)
+[2026-05-09 20:21:47,548] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_2I62.csv: 1 chunks distributed (hash=8125e5afdaa787d1)
+[2026-05-09 20:21:47,554] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_RQPN.xlsx: 1 chunks distributed (hash=92416ede0e3a29df)
+[2026-05-09 20:21:47,561] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx: 1 chunks distributed (hash=a128f2e7d6891473)
+[2026-05-09 20:21:47,571] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_ZPFX.pdf: 2 chunks distributed (hash=330920a5ce2cd319)
+[2026-05-09 20:21:47,577] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_OMMY.docx: 1 chunks distributed (hash=afbdf7af41bf540d)
+[2026-05-09 20:21:47,581] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_2F09.xlsx: 1 chunks distributed (hash=ff32f45028e67ddb)
+[2026-05-09 20:21:47,587] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt: 1 chunks distributed (hash=317ba591e77521a2)
+[2026-05-09 20:21:47,591] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_BNX4.xlsx: 1 chunks distributed (hash=f80b2958d36c313c)
+[2026-05-09 20:21:47,595] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/test_doc.txt: 1 chunks distributed (hash=e1c460839afeba03)
+[2026-05-09 20:21:47,601] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_K518.xlsx: 1 chunks distributed (hash=ee6f2c4015fe0440)
+[2026-05-09 20:21:47,608] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_3EES.pdf: 1 chunks distributed (hash=f3b32b2c4245b284)
+[2026-05-09 20:21:47,613] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt.LOCKED: 1 chunks distributed (hash=88cd4f05dd366d9a)
+[2026-05-09 20:21:47,618] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_61ID.xlsx: 1 chunks distributed (hash=81c8eea8d269d5fe)
+[2026-05-09 20:21:47,623] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_S9FJ.csv: 1 chunks distributed (hash=3339a57a09af262e)
+[2026-05-09 20:21:47,630] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/patient_records.csv: 1 chunks distributed (hash=90252d1c29c4baf2)
+[2026-05-09 20:21:47,636] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_D688.pdf: 1 chunks distributed (hash=8ae4e7aa702c15fb)
+[2026-05-09 20:21:47,643] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_7QZ7.csv: 1 chunks distributed (hash=ab0e54a96fe5dbc6)
+[2026-05-09 20:21:47,652] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_VLVU.txt: 1 chunks distributed (hash=22b4ebe51ddc79ee)
+[2026-05-09 20:21:47,665] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_HIPL.pdf: 1 chunks distributed (hash=8cb7fa10f5f2d9df)
+[2026-05-09 20:21:47,676] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf: 1 chunks distributed (hash=300efa50a9e0c9ed)
+[2026-05-09 20:21:47,683] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Budget_2024_B599.csv: 1 chunks distributed (hash=09a9ccb8902a19dc)
+[2026-05-09 20:21:47,691] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt: 1 chunks distributed (hash=2c0b62c1c12b1a06)
+[2026-05-09 20:21:47,697] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/employee_data.csv: 1 chunks distributed (hash=a620e68fac2ead13)
+[2026-05-09 20:21:47,703] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG9S.csv: 1 chunks distributed (hash=dda7e7bf61957705)
+[2026-05-09 20:21:47,710] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_ZDB7.csv: 1 chunks distributed (hash=e15124bde10bed1e)
+[2026-05-09 20:21:47,716] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_R5XA.xlsx: 1 chunks distributed (hash=93b7360ffd20af48)
+[2026-05-09 20:21:47,725] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Contract_Draft_5DQ1.txt: 1 chunks distributed (hash=6d00842af9aedc22)
+[2026-05-09 20:21:47,730] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/project_roadmap.md: 1 chunks distributed (hash=c55b29d1ad5dd055)
+[2026-05-09 20:21:47,736] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Budget_2024_OGMR.xlsx: 1 chunks distributed (hash=86b103f7dad7e6c7)
+[2026-05-09 20:21:47,740] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt.LOCKED: 1 chunks distributed (hash=8e4263cd09421d0a)
+[2026-05-09 20:21:47,746] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_9FIB.docx: 1 chunks distributed (hash=655c4b5cfc7990f9)
+[2026-05-09 20:21:47,750] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_54XI.pdf: 1 chunks distributed (hash=6d239831d23992f0)
+[2026-05-09 20:21:47,754] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_TEVA.csv: 1 chunks distributed (hash=f8eea693de231e6d)
+[2026-05-09 20:21:47,759] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_PP9H.txt: 1 chunks distributed (hash=ef2a469dfb945c52)
+[2026-05-09 20:21:47,765] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_6ZFF.xlsx: 1 chunks distributed (hash=b25985c2b1800746)
+[2026-05-09 20:21:47,770] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_K0FD.xlsx: 1 chunks distributed (hash=bdfc7a107f6cbaa1)
+[2026-05-09 20:21:47,775] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Client_List_Y8CA.pdf: 1 chunks distributed (hash=7f12d8593f8fd5c8)
+[2026-05-09 20:21:47,781] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG35.txt: 1 chunks distributed (hash=563d65546f7447e7)
+[2026-05-09 20:21:47,787] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Employee_Records_EHB1.pdf: 1 chunks distributed (hash=77e08c68ae45b247)
+[2026-05-09 20:21:47,793] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Client_List_ORP5.pdf: 1 chunks distributed (hash=81c46642eeba8b1f)
+[2026-05-09 20:21:47,802] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/encrypted_data.bin: 1 chunks distributed (hash=1802c9b285ab39fb)
+[2026-05-09 20:21:47,807] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_940O.csv: 1 chunks distributed (hash=e2f28862893f02bc)
+[2026-05-09 20:21:47,813] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_ML5C.docx: 1 chunks distributed (hash=0101524f416d12e9)
+[2026-05-09 20:21:47,819] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Z2QP.pdf: 1 chunks distributed (hash=b647ebc1d6213686)
+[2026-05-09 20:21:47,825] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_BTGU.docx: 1 chunks distributed (hash=c8cb6762274f3dc8)
+[2026-05-09 20:21:47,832] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Invoice_PWJ7.txt: 1 chunks distributed (hash=3c6ea403d68bfdc3)
+[2026-05-09 20:21:47,837] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_ZHV1.xlsx: 1 chunks distributed (hash=df4d47de10d4a165)
+[2026-05-09 20:21:47,842] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_EDC6.docx: 1 chunks distributed (hash=8769f9f24c7ec4c1)
+[2026-05-09 20:21:47,847] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/project_roadmap.md.LOCKED: 1 chunks distributed (hash=7649d00ddadc60dc)
+[2026-05-09 20:21:47,852] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_GJMK.csv: 1 chunks distributed (hash=e8a8ecba78523726)
+[2026-05-09 20:21:47,857] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/patient_records.csv.LOCKED: 1 chunks distributed (hash=8fb5414058c47be5)
+[2026-05-09 20:21:47,857] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/financial_report.txt: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,863] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/revil_payload.bin: 1 chunks distributed (hash=6b9bd13b07c5e77c)
+[2026-05-09 20:21:47,868] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/lockbit_payload.bin: 1 chunks distributed (hash=cd0fb5828fff2dca)
+[2026-05-09 20:21:47,876] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/packed_malware.exe: 1 chunks distributed (hash=41b0d6cca917b4fa)
+[2026-05-09 20:21:47,882] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/wannacry_payload.bin: 1 chunks distributed (hash=5e2be116de4021ca)
+[2026-05-09 20:21:47,887] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/clean_document.txt: 1 chunks distributed (hash=9cb97879eec5db57)
+[2026-05-09 20:21:47,892] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/polyglot_dropper.bin: 1 chunks distributed (hash=c203becfdf230850)
+[2026-05-09 20:21:47,897] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_attack_demo/ransom_note.txt: 1 chunks distributed (hash=bed4a3e6519ecaac)
+[2026-05-09 20:21:47,897] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/test.exe: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,898] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/poly.bin: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,898] INFO apps.guardian.p2p_store p2p_store.store_file:157 — Stored /home/bitslayer/standardnmit-backup/protected/_test_pe/lb.bin: 0 chunks distributed (hash=0e5751c026e543b2)
+[2026-05-09 20:21:47,899] INFO apps.guardian.p2p_store p2p_store.store_folder:84 — P2P store complete: 72 files, 70 chunks in 0.4s
+[2026-05-09 20:21:47,899] INFO apps.guardian.autostart autostart._step_2_p2p_store:154 — [Step 2] ✅ P2P Store complete: 72 files, 70 chunks distributed
+[2026-05-09 20:21:47,936] INFO apps.guardian.autostart autostart._step_3_seed_threats:218 — [Step 3] ✅ Threat scan complete: 44 events seeded into pipeline
+[2026-05-09 20:21:47,936] CRITICAL apps.guardian.daemon daemon.start:231 — ═══ VAULTSHIELD GUARDIAN STARTING ═══
+[2026-05-09 20:21:47,936] INFO apps.guardian.autostart autostart._step_4_start_guardian:376 — [Step 4] ✅ Guardian daemon started (dry_run=True)
+[2026-05-09 20:21:47,937] INFO apps.guardian.autostart autostart._bootstrap_sequence:90 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,937] INFO apps.guardian.autostart autostart._bootstrap_sequence:91 —   GUARDIAN AUTO-BOOTSTRAP — COMPLETE
+[2026-05-09 20:21:47,937] INFO apps.guardian.autostart autostart._bootstrap_sequence:92 —   All subsystems running autonomously.
+[2026-05-09 20:21:47,937] INFO apps.guardian.autostart autostart._bootstrap_sequence:93 — ═══════════════════════════════════════════════
+[2026-05-09 20:21:47,941] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv
+[2026-05-09 20:21:47,942] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt
+[2026-05-09 20:21:47,943] INFO apps.threat_engine.analyzer analyzer.plant_canary_files:426 — Planted canary: /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt
+[2026-05-09 20:21:47,943] INFO apps.guardian.daemon daemon.start:249 — MONITORING: /home/bitslayer/standardnmit-backup/protected (recursive=True)
+[2026-05-09 20:21:47,945] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [INFO] status — Guardian Daemon Started
+[2026-05-09 20:21:47,945] CRITICAL apps.guardian.daemon daemon.start:270 — ═══ GUARDIAN ACTIVE — Monitoring 1 paths ═══
+[2026-05-09 20:21:48,239] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,240] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.98 — score=0.98
+[2026-05-09 20:21:48,240] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.98)
+[2026-05-09 20:21:48,242] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,244] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,245] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=b7a971de95f7820818f9eb68d5dff5da port=9000
+[2026-05-09 20:21:48,245] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,245] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=33a2ad15036ce9bc2f8e840ace82e8fb port=9000
+[2026-05-09 20:21:48,245] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=647d74886f1ffdc2cde9a5c27389717d port=9000
+[2026-05-09 20:21:48,246] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,247] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,307] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,309] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.98 — score=0.98
+[2026-05-09 20:21:48,309] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.98)
+[2026-05-09 20:21:48,310] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,312] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,312] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=d5c3603039148f8b3e7dc6b7c6b70d8c port=9000
+[2026-05-09 20:21:48,313] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,313] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=99d2c69ab996321d8921bf66ef8362ba port=9000
+[2026-05-09 20:21:48,313] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=014c39b298c36dafaf343e36e9b2a88b port=9000
+[2026-05-09 20:21:48,314] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,314] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,376] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,377] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.98 — score=0.98
+[2026-05-09 20:21:48,377] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.98)
+[2026-05-09 20:21:48,378] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,381] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,381] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=eff90177a3a68537c9b43218603f6b36 port=9000
+[2026-05-09 20:21:48,381] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,381] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=de09b5b87a3676aba1e83c374b36b25c port=9000
+[2026-05-09 20:21:48,381] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=f7626d28232e2e2ab3737f291894361f port=9000
+[2026-05-09 20:21:48,382] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,383] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,444] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,445] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.98 — score=0.98
+[2026-05-09 20:21:48,445] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.98)
+[2026-05-09 20:21:48,446] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,449] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,449] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=17b95ed48444238aa66744f311c9b0b8 port=9000
+[2026-05-09 20:21:48,449] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,449] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=bbbbed1579a0f1e6f775e8c30148f7eb port=9000
+[2026-05-09 20:21:48,449] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=2e7585aaa342d8b25190fc6ad32b7635 port=9000
+[2026-05-09 20:21:48,450] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,451] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,512] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,513] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:21:48,513] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.97)
+[2026-05-09 20:21:48,514] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,516] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,516] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=731fb1cd78f5c5712fab83170cfa0df2 port=9000
+[2026-05-09 20:21:48,516] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,516] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=5c553e23878369462fde4372028cd767 port=9000
+[2026-05-09 20:21:48,517] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=39eb0182e7ef88eed31a29f50cbe26b2 port=9000
+[2026-05-09 20:21:48,518] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,518] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,580] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,581] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:21:48,581] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.97)
+[2026-05-09 20:21:48,582] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:21:48,585] INFO apps.dag_vault.dag dag._load:256 — Loaded 420 DAG nodes from disk
+[2026-05-09 20:21:48,585] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=d3b780a1a07de3b6e0c688615dbd6408 port=9000
+[2026-05-09 20:21:48,585] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:21:48,585] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=ca48c4653e6b20247589c88d840e04eb port=9000
+[2026-05-09 20:21:48,585] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=3e167db95101fd10fa012b3017e8266c port=9000
+[2026-05-09 20:21:48,587] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:21:48,587] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:21:48,653] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,716] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,844] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,905] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:48,967] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:49,029] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:51,077] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 97fab28b17bf for /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt
+[2026-05-09 20:21:51,077] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,082] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:21:51,085] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:51,088] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node a2f9a801dbe3 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx
+[2026-05-09 20:21:51,088] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,090] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 90691e722e8c for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt
+[2026-05-09 20:21:51,090] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,093] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node ca9cd0f9d3ab for /home/bitslayer/standardnmit-backup/protected/Employee_Records_ZPFX.pdf
+[2026-05-09 20:21:51,093] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Employee_Records_ZPFX.pdf (2 chunks, 2 new, 0 deduped)
+[2026-05-09 20:21:51,095] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 58e7fc6e4533 for /home/bitslayer/standardnmit-backup/protected/Invoice_ZDB7.csv
+[2026-05-09 20:21:51,095] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_ZDB7.csv (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,097] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 716a54c82e81 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_WDIT.docx
+[2026-05-09 20:21:51,097] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_WDIT.docx (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,100] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node ab0f34f032bd for /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf
+[2026-05-09 20:21:51,100] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,102] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 42b4baf45220 for /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx
+[2026-05-09 20:21:51,102] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,105] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 6cc4645c09c7 for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf
+[2026-05-09 20:21:51,105] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,107] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 99ef77d9d63f for /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv
+[2026-05-09 20:21:51,107] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,108] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 1edabcb5439b for /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt
+[2026-05-09 20:21:51,108] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,110] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node ed7e0afe6f62 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt
+[2026-05-09 20:21:51,110] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:51,480] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 3a2d2dcc3ff8 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf
+[2026-05-09 20:21:51,480] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:51,485] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:21:52,191] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:52,194] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node e346495fad02 for /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx
+[2026-05-09 20:21:52,194] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:52,197] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 41103eeb6fe4 for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf
+[2026-05-09 20:21:52,197] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:52,200] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 22e3340086f8 for /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv
+[2026-05-09 20:21:52,200] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:52,203] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 346c600f7ca6 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt
+[2026-05-09 20:21:52,203] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:52,205] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7861264a1330 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt
+[2026-05-09 20:21:52,205] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:54,895] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:54,899] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:54,960] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:54,960] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:57,113] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 88e4ebcfe07b for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:21:57,113] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:21:58,208] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7c68cfe71274 for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:21:58,208] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:21:58,902] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:21:58,902] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:01,117] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node c225cca62e66 for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:22:01,117] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt (1 chunks, 1 new, 0 deduped)
+[2026-05-09 20:22:02,212] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fd06fb48024e for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:22:02,212] DEBUG apps.dag_vault.watcher watcher._on_file_change:327 — CDP snapshot: /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt (1 chunks, 0 new, 1 deduped)
+[2026-05-09 20:22:02,844] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7fba061bd2e5 for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:22:02,844] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 2ffd53c11d02 for /home/bitslayer/standardnmit-backup/protected/test_watchdog_trigger.txt
+[2026-05-09 20:22:02,853] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:02,856] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:02,907] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:02,916] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:02,982] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:02,984] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:22:02,984] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 5 files affected by PID 0 (score=0.97)
+[2026-05-09 20:22:02,984] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:02,985] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:22:02,985] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,985] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 2 files affected by PID 0 (score=0.97)
+[2026-05-09 20:22:02,986] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,988] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,988] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=60edcbec714e02ddbc971b4c3aa782f5 port=9000
+[2026-05-09 20:22:02,988] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=e9312c55d53e36bcc435559def5a192a port=9000
+[2026-05-09 20:22:02,988] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=20306236cd4a816e3559afdbd8a19ac8 port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=9f273de4e2ab02c0c3029d159cd6135a port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=386df473a7b1480c93bdf2521552475a port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,990] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=9b9fa8b5f1382840306eeefbcb6c26b2 port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=68671f96a67c7df0a56884185a816f0e port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=ce12c76054d4f9aca3a57d38016bf04f port=9000
+[2026-05-09 20:22:02,989] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=c5c0572d3e9d6b5cc66134f37e2d2195 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=957a74e32a37f78808f6389dc2c202fa port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=b3a23cbb9eb5bd0e52401358e5b33d35 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=f93f184bd5b6650441f25cf6c5e4f72c port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=2ae526da3d1454938fa89bd450efb2f9 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=9eb0521479300acd99d2a0c63f773da6 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=e7f81c4d96d050bb2ca52e76481b9813 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=839b3bd445e94002c0dfe02cbf9634b7 port=9000
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=a9694be4fb2d422206749a94a6ec666b port=9000
+[2026-05-09 20:22:02,991] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=e825a3219de06b16a7179e8b587c46c9 port=9000
+[2026-05-09 20:22:02,991] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=18d3ce097471caf7112a658881104fd4 port=9000
+[2026-05-09 20:22:02,990] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,991] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=f4ea134cff458ababa879e96508be897 port=9000
+[2026-05-09 20:22:02,991] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,991] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,990] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=dff211a7c3509d47b5f28c402f0a5124 port=9000
+[2026-05-09 20:22:02,993] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,994] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,994] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,994] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:02,996] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,998] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:02,999] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/2 files restored (0.0s) — 0 verified
+[2026-05-09 20:22:02,999] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:22:03,001] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,001] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,001] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,005] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,008] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,011] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 3/5 files restored (0.0s) — 3 verified
+[2026-05-09 20:22:03,012] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:22:03,061] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:03,062] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:22:03,062] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.97)
+[2026-05-09 20:22:03,064] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,067] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,067] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=bd130a17afcc47d67ad3fbcbcde62493 port=9000
+[2026-05-09 20:22:03,067] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:03,067] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=4d0950780c47ca751cb89c05bd966b6d port=9000
+[2026-05-09 20:22:03,067] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=10cb5e9170be8647e913a4600d442f71 port=9000
+[2026-05-09 20:22:03,068] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,071] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,073] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:22:03,073] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:22:03,076] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:03,077] CRITICAL apps.guardian.daemon daemon._handle_threat:437 — THREAT DETECTED: PID 0 (unknown) score=0.97 — score=0.97
+[2026-05-09 20:22:03,077] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:118 — RECOVERY INITIATED: 1 files affected by PID 0 (score=0.97)
+[2026-05-09 20:22:03,079] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,081] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,081] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=e51213d78a21c595a6393906f930808e port=9000
+[2026-05-09 20:22:03,082] INFO apps.p2p_mesh.protocol protocol.discover_lan_peers:248 — Scanning LAN for VaultShield peers...
+[2026-05-09 20:22:03,082] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=ffd29e40a5dec7a824df30772de859b1 port=9000
+[2026-05-09 20:22:03,082] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=da3657ab5f33967974e63091cffee819 port=9000
+[2026-05-09 20:22:03,082] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,085] INFO apps.dag_vault.dag dag._load:256 — Loaded 444 DAG nodes from disk
+[2026-05-09 20:22:03,087] CRITICAL apps.guardian.recovery_bridge recovery_bridge.recover_from_attack:192 — RECOVERY COMPLETE: 0/1 files restored (0.0s) — 0 verified
+[2026-05-09 20:22:03,087] INFO apps.guardian.alerts alerts.send_alert:185 — Alert dispatched: [EMERGENCY] kill_switch — Ransomware Killed: unknown (PID 0)
+[2026-05-09 20:22:03,869] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:03,872] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:03,879] WARNING django.request log.log_response:253 — Not Found: /api/v1/threats/scan/file/
+[2026-05-09 20:22:03,880] WARNING django.channels.server runserver.log_action:189 — HTTP POST /api/v1/threats/scan/file/ 404 [0.00, 127.0.0.1:41816]
+[2026-05-09 20:22:03,884] WARNING django.request log.log_response:253 — Bad Request: /api/v1/threats/scan/file/
+[2026-05-09 20:22:03,884] WARNING django.channels.server runserver.log_action:191 — HTTP POST /api/v1/threats/scan/file/ 400 [0.00, 127.0.0.1:41822]
+[2026-05-09 20:22:03,885] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 321e6d8abdda for /home/bitslayer/standardnmit-backup/protected/high_entropy_test.bin
+[2026-05-09 20:22:03,885] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 27ed9fa6b34c for /home/bitslayer/standardnmit-backup/protected/high_entropy_test.bin
+[2026-05-09 20:22:03,890] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:03,915] WARNING django.request log.log_response:253 — Not Found: /api/v1/dag/node/nonexistent_node_id/
+[2026-05-09 20:22:03,915] WARNING django.channels.server runserver.log_action:189 — HTTP GET /api/v1/dag/node/nonexistent_node_id/ 404 [0.00, 127.0.0.1:41880]
+[2026-05-09 20:22:03,919] WARNING django.request log.log_response:253 — Bad Request: /api/v1/recover/file/
+[2026-05-09 20:22:03,920] WARNING django.channels.server runserver.log_action:191 — HTTP POST /api/v1/recover/file/ 400 [0.00, 127.0.0.1:41896]
+[2026-05-09 20:22:03,923] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:03,926] INFO apps.dag_vault.dag dag._load:256 — Loaded 446 DAG nodes from disk
+[2026-05-09 20:22:03,932] INFO apps.dag_vault.recovery recovery.create_recovery_plan:172 — Recovery plan 88d2a2dc-3e2c-44ea-b8e3-bb04a9eaf2c5: 126 files, 173474 bytes, est. 1.0s
+[2026-05-09 20:22:03,945] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:03,960] WARNING django.request log.log_response:253 — Bad Request: /api/v1/recover/bulk/
+[2026-05-09 20:22:03,960] WARNING django.channels.server runserver.log_action:191 — HTTP POST /api/v1/recover/bulk/ 400 [0.00, 127.0.0.1:41920]
+[2026-05-09 20:22:03,964] CRITICAL apps.dag_vault.recovery recovery.emergency_snapshot:83 — EMERGENCY SNAPSHOT initiated for 1 directories
+[2026-05-09 20:22:03,964] DEBUG apps.dag_vault.chunker chunker.__init__:103 — FastCDC init: min=2048 avg=8192 max=65536 mask_s=3fff mask_l=fff
+[2026-05-09 20:22:03,965] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 5fb637bc4c5e for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_WDIT.docx
+[2026-05-09 20:22:03,966] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 951ee5c1b973 for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_3SI8.pdf
+[2026-05-09 20:22:03,966] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 800ea502bb85 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_MSG2.txt
+[2026-05-09 20:22:03,967] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node f33d8b746b22 for /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt
+[2026-05-09 20:22:03,967] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d9f59be07e39 for /home/bitslayer/standardnmit-backup/protected/!!!READ_ME_TO_RECOVER!!!.txt
+[2026-05-09 20:22:03,968] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node c1faff1607bf for /home/bitslayer/standardnmit-backup/protected/Invoice_0NPK.xlsx
+[2026-05-09 20:22:03,968] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node dda8e5e90b11 for /home/bitslayer/standardnmit-backup/protected/HOW_TO_DECRYPT_FILES.html
+[2026-05-09 20:22:03,969] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 022806132a25 for /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt
+[2026-05-09 20:22:03,969] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 046183a8e18c for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_Z5JA.txt
+[2026-05-09 20:22:03,970] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 1a51d034bf81 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_MZNM.xlsx
+[2026-05-09 20:22:03,971] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 91cdedf75fba for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_VZXE.docx
+[2026-05-09 20:22:03,971] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d13075546c31 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_2I62.csv
+[2026-05-09 20:22:03,971] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 9c9fd45de069 for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_RQPN.xlsx
+[2026-05-09 20:22:03,972] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 3c0fff6c2604 for /home/bitslayer/standardnmit-backup/protected/Invoice_R6NB.docx
+[2026-05-09 20:22:03,972] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node f53d62118b15 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_ZPFX.pdf
+[2026-05-09 20:22:03,973] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7803625ca83e for /home/bitslayer/standardnmit-backup/protected/Invoice_OMMY.docx
+[2026-05-09 20:22:03,973] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 27c33c5999f9 for /home/bitslayer/standardnmit-backup/protected/Invoice_2F09.xlsx
+[2026-05-09 20:22:03,974] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node b987377a3c49 for /home/bitslayer/standardnmit-backup/protected/Invoice_Z6JU.txt
+[2026-05-09 20:22:03,974] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 32559d664a2d for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_BNX4.xlsx
+[2026-05-09 20:22:03,974] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 4becbb21b355 for /home/bitslayer/standardnmit-backup/protected/Invoice_L0HY.csv
+[2026-05-09 20:22:03,975] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fa9f654cfdcf for /home/bitslayer/standardnmit-backup/protected/test_doc.txt
+[2026-05-09 20:22:03,975] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 2c972f90515a for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_K518.xlsx
+[2026-05-09 20:22:03,976] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node c759ea332d5d for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_3EES.pdf
+[2026-05-09 20:22:03,977] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node ed3ab773a4c2 for /home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt.LOCKED
+[2026-05-09 20:22:03,977] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d92e4ad264e0 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_61ID.xlsx
+[2026-05-09 20:22:03,978] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node de56ad91a2d2 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_S9FJ.csv
+[2026-05-09 20:22:03,978] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 92f1590e11b1 for /home/bitslayer/standardnmit-backup/protected/patient_records.csv
+[2026-05-09 20:22:03,979] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fb16e692826c for /home/bitslayer/standardnmit-backup/protected/Invoice_D688.pdf
+[2026-05-09 20:22:03,979] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node bf351b6aaeaf for /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_7QZ7.csv
+[2026-05-09 20:22:03,980] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 302cf0d756ba for /home/bitslayer/standardnmit-backup/protected/Employee_Records_VLVU.txt
+[2026-05-09 20:22:03,980] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7f1b1ddbcbb8 for /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_HIPL.pdf
+[2026-05-09 20:22:03,981] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node b319577c6cd0 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_JNEK.pdf
+[2026-05-09 20:22:03,981] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 65bcdf64708c for /home/bitslayer/standardnmit-backup/protected/Budget_2024_B599.csv
+[2026-05-09 20:22:03,982] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 6e0a1bdecb7a for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_XEVJ.txt
+[2026-05-09 20:22:03,982] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 1f413dd27067 for /home/bitslayer/standardnmit-backup/protected/employee_data.csv
+[2026-05-09 20:22:03,983] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 422c289173e9 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG9S.csv
+[2026-05-09 20:22:03,983] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node a80ff8546104 for /home/bitslayer/standardnmit-backup/protected/Invoice_ZDB7.csv
+[2026-05-09 20:22:03,983] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node f78157ab2070 for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_R5XA.xlsx
+[2026-05-09 20:22:03,984] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 9f55e9a79841 for /home/bitslayer/standardnmit-backup/protected/Contract_Draft_5DQ1.txt
+[2026-05-09 20:22:03,984] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node f46dee2ff18e for /home/bitslayer/standardnmit-backup/protected/project_roadmap.md
+[2026-05-09 20:22:03,985] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 004688b15fd6 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Y2HA.txt
+[2026-05-09 20:22:03,985] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7d76a49bc077 for /home/bitslayer/standardnmit-backup/protected/Budget_2024_OGMR.xlsx
+[2026-05-09 20:22:03,986] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 6658972f002a for /home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt.LOCKED
+[2026-05-09 20:22:03,987] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node dc4f585c3d48 for /home/bitslayer/standardnmit-backup/protected/Employee_Records_9FIB.docx
+[2026-05-09 20:22:03,987] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 30373b4971a9 for /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_54XI.pdf
+[2026-05-09 20:22:03,987] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 9f02235af416 for /home/bitslayer/standardnmit-backup/protected/Invoice_TEVA.csv
+[2026-05-09 20:22:03,988] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 4fda9bd661d0 for /home/bitslayer/standardnmit-backup/protected/Invoice_PP9H.txt
+[2026-05-09 20:22:03,988] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d51a1acca4c2 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_6ZFF.xlsx
+[2026-05-09 20:22:03,989] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fee4e1984c03 for /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_K0FD.xlsx
+[2026-05-09 20:22:03,989] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node b4e8cc8a0ba0 for /home/bitslayer/standardnmit-backup/protected/Client_List_Y8CA.pdf
+[2026-05-09 20:22:03,990] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 5e85f17bc337 for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_IG35.txt
+[2026-05-09 20:22:03,990] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 685a90c0217e for /home/bitslayer/standardnmit-backup/protected/Employee_Records_EHB1.pdf
+[2026-05-09 20:22:03,991] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 14f26ab595bf for /home/bitslayer/standardnmit-backup/protected/Client_List_ORP5.pdf
+[2026-05-09 20:22:03,992] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node cda5cba2ec3c for /home/bitslayer/standardnmit-backup/protected/encrypted_data.bin
+[2026-05-09 20:22:03,992] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 4bbb4019cfed for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_940O.csv
+[2026-05-09 20:22:03,993] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node e5ef28625828 for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_ML5C.docx
+[2026-05-09 20:22:03,993] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 0e7796a26e8e for /home/bitslayer/standardnmit-backup/protected/Tax_Returns_Z2QP.pdf
+[2026-05-09 20:22:03,994] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 1d7d7db89a58 for /home/bitslayer/standardnmit-backup/protected/Payroll_Summary_BTGU.docx
+[2026-05-09 20:22:03,994] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node c38bc9e0277f for /home/bitslayer/standardnmit-backup/protected/Invoice_PWJ7.txt
+[2026-05-09 20:22:03,995] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 382e9c0d02c2 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_ZHV1.xlsx
+[2026-05-09 20:22:03,995] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 7a9d316698d6 for /home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_EDC6.docx
+[2026-05-09 20:22:03,996] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 569ddbfd9ed1 for /home/bitslayer/standardnmit-backup/protected/project_roadmap.md.LOCKED
+[2026-05-09 20:22:03,996] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 07a8dff632b3 for /home/bitslayer/standardnmit-backup/protected/Insurance_Policy_GJMK.csv
+[2026-05-09 20:22:03,997] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 911194222233 for /home/bitslayer/standardnmit-backup/protected/patient_records.csv.LOCKED
+[2026-05-09 20:22:03,997] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 1c73a3506a40 for /home/bitslayer/standardnmit-backup/protected/financial_report.txt
+[2026-05-09 20:22:03,999] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 85395d97af3a for /home/bitslayer/standardnmit-backup/protected/_attack_demo/revil_payload.bin
+[2026-05-09 20:22:03,999] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 4ea7028247ed for /home/bitslayer/standardnmit-backup/protected/_attack_demo/lockbit_payload.bin
+[2026-05-09 20:22:04,000] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 137599ea3fb1 for /home/bitslayer/standardnmit-backup/protected/_attack_demo/packed_malware.exe
+[2026-05-09 20:22:04,000] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d10caa20797a for /home/bitslayer/standardnmit-backup/protected/_attack_demo/wannacry_payload.bin
+[2026-05-09 20:22:04,001] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 999b0294bf94 for /home/bitslayer/standardnmit-backup/protected/_attack_demo/clean_document.txt
+[2026-05-09 20:22:04,001] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 946c91716911 for /home/bitslayer/standardnmit-backup/protected/_attack_demo/polyglot_dropper.bin
+[2026-05-09 20:22:04,002] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node ae540bc834e8 for /home/bitslayer/standardnmit-backup/protected/_attack_demo/ransom_note.txt
+[2026-05-09 20:22:04,003] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 65f3ef11032e for /home/bitslayer/standardnmit-backup/protected/_test_pe/test.exe
+[2026-05-09 20:22:04,003] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 165a0a970138 for /home/bitslayer/standardnmit-backup/protected/_test_pe/poly.bin
+[2026-05-09 20:22:04,003] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node db96545d3fe9 for /home/bitslayer/standardnmit-backup/protected/_test_pe/lb.bin
+[2026-05-09 20:22:04,004] CRITICAL apps.dag_vault.recovery recovery.emergency_snapshot:125 — Emergency snapshot complete: 75 files in 0.04s
+[2026-05-09 20:22:04,008] INFO apps.dag_vault.dag dag._load_or_generate:50 — Loaded signing keys from /home/bitslayer/standardnmit-backup/data/keys
+[2026-05-09 20:22:04,008] INFO apps.dag_chain.ledger ledger._load:301 — Loaded 4 chain anchors
+[2026-05-09 20:22:04,008] INFO apps.dag_chain.ledger ledger.create_attestation:389 — Created attestation b87af449-4de6-45b1-b2af-cf6e1b6c0d51 for /home/bitslayer/nmit/protected/_attack_test/generic_ransom.txt
+[2026-05-09 20:22:04,024] INFO apps.p2p_mesh.protocol protocol.__init__:223 — P2P Mesh initialized: node=89b52d4f49ac52cfb0f11e8fadfbaf94 port=9000
+[2026-05-09 20:22:04,049] WARNING django.request log.log_response:253 — Bad Request: /api/v1/scan/directory/
+[2026-05-09 20:22:04,049] WARNING django.channels.server runserver.log_action:191 — HTTP POST /api/v1/scan/directory/ 400 [0.00, 127.0.0.1:42014]
+[2026-05-09 20:22:04,058] WARNING django.request log.log_response:253 — Not Found: /api/v1/nonexistent/endpoint/
+[2026-05-09 20:22:04,058] WARNING django.channels.server runserver.log_action:189 — HTTP GET /api/v1/nonexistent/endpoint/ 404 [0.01, 127.0.0.1:42030]
+[2026-05-09 20:22:04,062] WARNING django.request log.log_response:253 — Bad Request: /api/v1/scan/file/
+[2026-05-09 20:22:04,063] WARNING django.channels.server runserver.log_action:191 — HTTP POST /api/v1/scan/file/ 400 [0.00, 127.0.0.1:42034]
+[2026-05-09 20:22:04,090] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,172] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,175] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,183] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,187] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,194] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,197] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,206] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,209] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,220] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,224] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,234] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,238] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,242] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,252] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,255] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,267] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,270] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,282] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,286] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,297] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,301] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,312] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,315] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,318] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,328] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,331] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,344] INFO apps.threat_engine.yara_engine yara_engine._compile_rules:226 — YARA rules compiled: 1 sources
+[2026-05-09 20:22:04,347] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,366] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 56bcbb6250cf for /home/bitslayer/standardnmit-backup/protected/_attack_test/revil_payload.bin
+[2026-05-09 20:22:04,366] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 85cd0ade7d4d for /home/bitslayer/standardnmit-backup/protected/_attack_test/revil_payload.bin
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 2c0bc0af5eb1 for /home/bitslayer/standardnmit-backup/protected/_attack_test/lockbit_payload.bin
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 019f57d4cafe for /home/bitslayer/standardnmit-backup/protected/_attack_test/lockbit_payload.bin
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fe0db103b5ae for /home/bitslayer/standardnmit-backup/protected/_attack_test/packed_malware.exe
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 2a1ae8cb0146 for /home/bitslayer/standardnmit-backup/protected/_attack_test/generic_ransom.txt
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d6d6ba7941a8 for /home/bitslayer/standardnmit-backup/protected/_attack_test/conti_payload.bin
+[2026-05-09 20:22:04,367] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d061c80f5cc5 for /home/bitslayer/standardnmit-backup/protected/_attack_test/blackcat_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 19a1f2d93317 for /home/bitslayer/standardnmit-backup/protected/_attack_test/notpetya_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node d773287e9c48 for /home/bitslayer/standardnmit-backup/protected/_attack_test/packed_malware.exe
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 97e28a6595ad for /home/bitslayer/standardnmit-backup/protected/_attack_test/ryuk_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node b2e0efe762e8 for /home/bitslayer/standardnmit-backup/protected/_attack_test/generic_ransom.txt
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node e04a10b06d26 for /home/bitslayer/standardnmit-backup/protected/_attack_test/wannacry_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 8f697a20fe4e for /home/bitslayer/standardnmit-backup/protected/_attack_test/clean_document.txt
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node f63eb215d7c1 for /home/bitslayer/standardnmit-backup/protected/_attack_test/conti_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 136573929a48 for /home/bitslayer/standardnmit-backup/protected/_attack_test/polyglot_dropper.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 55d9db93a367 for /home/bitslayer/standardnmit-backup/protected/_attack_test/blackcat_payload.bin
+[2026-05-09 20:22:04,368] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 4193682dec9d for /home/bitslayer/standardnmit-backup/protected/_attack_test/multi_detection.bin
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node fdf3fac3a476 for /home/bitslayer/standardnmit-backup/protected/_attack_test/encrypted_data.bin
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 760936ae491e for /home/bitslayer/standardnmit-backup/protected/_attack_test/notpetya_payload.bin
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 959acdfdd8db for /home/bitslayer/standardnmit-backup/protected/_attack_test/ryuk_payload.bin
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node cca6652d7402 for /home/bitslayer/standardnmit-backup/protected/_attack_test/wannacry_payload.bin
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 45523c93e5c2 for /home/bitslayer/standardnmit-backup/protected/_attack_test/clean_document.txt
+[2026-05-09 20:22:04,369] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 15a5b26d53f7 for /home/bitslayer/standardnmit-backup/protected/_attack_test/polyglot_dropper.bin
+[2026-05-09 20:22:04,370] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node dc454a2a4a42 for /home/bitslayer/standardnmit-backup/protected/_attack_test/multi_detection.bin
+[2026-05-09 20:22:04,370] DEBUG apps.dag_vault.dag dag.create_node:310 — Created DAG node 300c5151ccab for /home/bitslayer/standardnmit-backup/protected/_attack_test/encrypted_data.bin
+[2026-05-09 20:22:04,373] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl
+[2026-05-09 20:22:04,390] INFO apps.threat_engine.ml.classifier classifier._load_or_create_model:232 — Loaded model v1.0.0 from /home/bitslayer/standardnmit-backup/apps/threat_engine/ml/models/ransomware_xgb.pkl

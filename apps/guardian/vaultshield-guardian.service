@@ -1,0 +1,29 @@
+[Unit]
+Description=VaultShield Guardian — 24/7 Ransomware Defense Daemon
+After=network.target redis.service postgresql.service
+Wants=redis.service
+
+[Service]
+Type=simple
+User=vaultshield
+Group=vaultshield
+WorkingDirectory=/opt/vaultshield
+Environment=DJANGO_SETTINGS_MODULE=vaultshield.settings_dev
+ExecStart=/opt/vaultshield/venv/bin/python manage.py guardian --paths /data /documents /backup
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/vaultshield/logs /opt/vaultshield/data /data /documents /backup
+PrivateTmp=true
+
+# Resource limits
+CPUQuota=10%
+MemoryMax=2G
+
+[Install]
+WantedBy=multi-user.target

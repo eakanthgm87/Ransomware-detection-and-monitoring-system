@@ -1,0 +1,690 @@
+{
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_011.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_011.txt",
+    "sha256": "c7fdcf9dfef770fd415ff8c5bbc8c57d8b04f391564a9b7a38573500c80565f9",
+    "size": 1030,
+    "mtime": 1778380832.3847342,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4692183
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_007.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_007.txt",
+    "sha256": "33c0d38d92c47fa815d43d2a263bc53f5c66ab98296b18e84f95639841bd6b30",
+    "size": 1020,
+    "mtime": 1778380832.3842835,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4699037
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_010.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_010.txt",
+    "sha256": "581676d2378a62bf60d9316599a45e8376c6db9dfb881188655b7ee3ed5f5452",
+    "size": 1030,
+    "mtime": 1778380832.3846235,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4706225
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_009.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_009.txt",
+    "sha256": "0db39d0e34a13f4312461e26ce186eb9fc09ef9e6a06a6f1ce79b0b4b28d27af",
+    "size": 1020,
+    "mtime": 1778380832.3845143,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4717236
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_012.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_012.txt",
+    "sha256": "1b8940486f63db8d7a0497873f7e60906bc1ce9ac616ab973ff42866186d2b07",
+    "size": 1030,
+    "mtime": 1778380832.3848295,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4718835
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_014.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_014.txt",
+    "sha256": "116de74ec08ea20503c06a817a9955deb499634e45f56b98678c512b0060e474",
+    "size": 1030,
+    "mtime": 1778380832.3850412,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4719384
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_006.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_006.txt",
+    "sha256": "c3f784395b7e647fe57ae705db200ef654625e32125c56ae81d566ae292b3997",
+    "size": 1020,
+    "mtime": 1778380832.384146,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4745972
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_013.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_013.txt",
+    "sha256": "574e52a3eb3b16009e86e43b5147463cca434510fbc1854d3d85ea80ccfb7de8",
+    "size": 1030,
+    "mtime": 1778380832.3849456,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4762702
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_008.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_008.txt",
+    "sha256": "948a786bf522032731e0e7e541f0c22f81fa50559f3c2f34132a0a30f4dee872",
+    "size": 1020,
+    "mtime": 1778380832.3844056,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4765368
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_002.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_002.txt",
+    "sha256": "3df5f6fda2b8e5366e1591ea3458bc9e7b99369a144312c26d2346108aa9051e",
+    "size": 1020,
+    "mtime": 1778380832.3836048,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4766579
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_000.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_000.txt",
+    "sha256": "2fd0a43f8ad5e0800ac2ddf07067a4e8348246a45c7669f35f74cdbc51428419",
+    "size": 1020,
+    "mtime": 1778380832.3833518,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4772828
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_005.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_005.txt",
+    "sha256": "08858a35c9d2192c5e492a606251ffd4c5b5215d951d16fd9012a33f6d8ac98d",
+    "size": 1020,
+    "mtime": 1778380832.3839974,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4781435
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_001.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_001.txt",
+    "sha256": "5cf2be91c1354529ca07a6e12d52b3aacbeb1833df6a0d1757b1911299a14ceb",
+    "size": 1020,
+    "mtime": 1778380832.3834975,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4785376
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_004.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_004.txt",
+    "sha256": "3c35f9a205759236d51795e9cde93c169e72b045f01cfe8104a4fc90cc03078f",
+    "size": 1020,
+    "mtime": 1778380832.3838723,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4790268
+  },
+  "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_003.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/autoguard/_simulation_test/document_003.txt",
+    "sha256": "e4e3ab865848ea4cad1a189826b5523c89f6aaf616502d47f65cf00e4a50a150",
+    "size": 1020,
+    "mtime": 1778380832.3837233,
+    "mode": 33204,
+    "backed_up_at": 1778380832.4795935
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_MW87.pdf": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_MW87.pdf",
+    "sha256": "ee2ade8a1a1571b7f67e0a52519f9b4e6c3ec358fe16afb26a1746a35e4c0509",
+    "size": 2348,
+    "mtime": 1778379001.660715,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7593334
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Employee_Records_033G.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Employee_Records_033G.csv",
+    "sha256": "9f899de4a4ad3f3828b31ab01c2b4922d1719b085158469b2703c7574f610150",
+    "size": 1193,
+    "mtime": 1778379098.1759703,
+    "mode": 33204,
+    "backed_up_at": 1778380955.760167
+  },
+  "/home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt",
+    "sha256": "0902d9e954e9b378418e51acb7f3459858cdb976486ffb1b5eef885f9038b423",
+    "size": 473,
+    "mtime": 1778354431.5444846,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7604358
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_VYFS.pdf": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_VYFS.pdf",
+    "sha256": "4541f29633fb2322aed4001199e310b86db197c54afb56b4c4e85c6c2514b722",
+    "size": 2338,
+    "mtime": 1778379001.3295739,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7612274
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_ZQL2.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_ZQL2.csv",
+    "sha256": "f803dcbd4eb17dc55deb97cf5f8a3089608d75ddc72e8c1faaa81e03e5ab774b",
+    "size": 1325,
+    "mtime": 1778379078.6688516,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7615297
+  },
+  "/home/bitslayer/standardnmit-backup/protected/!!!READ_ME_TO_RECOVER!!!.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/!!!READ_ME_TO_RECOVER!!!.txt",
+    "sha256": "81adbb5f432aac4fb036f8394da1099f07d24f4c4c6e31a9c1b52dc5ca29a761",
+    "size": 2530,
+    "mtime": 1778315722.0058665,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7646697
+  },
+  "/home/bitslayer/standardnmit-backup/protected/HOW_TO_DECRYPT_FILES.html": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/HOW_TO_DECRYPT_FILES.html",
+    "sha256": "cbf6e072e3e47fa720ebe874675400e45730493d56f27d23ba2095a5ddc8c7d9",
+    "size": 2670,
+    "mtime": 1778315722.005956,
+    "mode": 33204,
+    "backed_up_at": 1778380955.766023
+  },
+  "/home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt",
+    "sha256": "d0e0a4874b948ceb40199aaeffd3cda4a5069c9f062c5a7ab27289052bb4668d",
+    "size": 868,
+    "mtime": 1778315722.006063,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7671068
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Employee_Records_UST9.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Employee_Records_UST9.txt",
+    "sha256": "926e242ed1d2bc027d84bcaee1aa85115a4ea68c4b0da3daa4cb6829d1b652be",
+    "size": 653,
+    "mtime": 1778379078.3645756,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7678616
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Client_List_GCX8.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Client_List_GCX8.docx",
+    "sha256": "d4a605ad37e582de88f0f42ca0db3673ec532599db29d0696d49da0df7e4d3d8",
+    "size": 4098,
+    "mtime": 1778379078.3668456,
+    "mode": 33204,
+    "backed_up_at": 1778380955.768948
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_CI1G.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_CI1G.docx",
+    "sha256": "b2125fb28c2fc11d946fd7178214ddde23d8716826739d0c3f012e2c385b7f9b",
+    "size": 2252,
+    "mtime": 1778379078.6710207,
+    "mode": 33204,
+    "backed_up_at": 1778380955.770056
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Client_List_4TMT.xlsx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Client_List_4TMT.xlsx",
+    "sha256": "71a61aec4b7a38824e69ee48ac661be29bfd268f0409c372f84c3307e67b0175",
+    "size": 1442,
+    "mtime": 1778379001.91309,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7713842
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Client_List_OV44.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Client_List_OV44.txt",
+    "sha256": "75dfec804c642e6c50ba310848a48fa15bb97f7e55928eb69129ab379954c8e5",
+    "size": 1140,
+    "mtime": 1778379053.0670886,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7725742
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Insurance_Policy_FE38.pdf": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Insurance_Policy_FE38.pdf",
+    "sha256": "f5657d6a8ebdef8d54c94c40712eef52b649da78f7bdae928982621a3c40986f",
+    "size": 2823,
+    "mtime": 1778379098.530377,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7728088
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Budget_2024_N2Q1.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Budget_2024_N2Q1.csv",
+    "sha256": "991ce51e141d404b2d8baa211c07846324934abd5df7b7ac370b546681b8d001",
+    "size": 1009,
+    "mtime": 1778379001.553505,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7743814
+  },
+  "/home/bitslayer/standardnmit-backup/protected/test_doc.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/test_doc.txt",
+    "sha256": "60eb147bae8cdb2e3314f81318ab3385df32b2aac40daf5a836052dcb5477456",
+    "size": 121,
+    "mtime": 1778354431.5490909,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7758021
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_WBTO.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_WBTO.csv",
+    "sha256": "33ee728357cde6635f2a2fa0e9b0336da1fcd1e1c3faa29b094a88ea2f2f1c01",
+    "size": 1000,
+    "mtime": 1778379078.6703198,
+    "mode": 33204,
+    "backed_up_at": 1778380955.776558
+  },
+  "/home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt.LOCKED": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/ssh_keys_backup.txt.LOCKED",
+    "sha256": "75e02bfba5035c0e9d04f9a32153ddf305c6b369ff450730456028b3694ccdc9",
+    "size": 565,
+    "mtime": 1778315722.0057771,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7776647
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Insurance_Policy_FE6T.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Insurance_Policy_FE6T.csv",
+    "sha256": "9daed628301ad0473af6fb5104020a0c3c24598f261132fb6bcfc96da3351505",
+    "size": 1588,
+    "mtime": 1778379001.6630125,
+    "mode": 33204,
+    "backed_up_at": 1778380955.779055
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_Z9LE.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Q4_Financial_Report_Z9LE.docx",
+    "sha256": "099389c6e1dadf144c12d7cea2b6756db63ca3a19641f35011d5db484b0996e9",
+    "size": 2134,
+    "mtime": 1778379001.9118965,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7793746
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_4FMW.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Contract_Draft_4FMW.csv",
+    "sha256": "684cd81f6b85e5c31c91c7f59956f6500524786cae5a9a65dbd9280f87b95b44",
+    "size": 1491,
+    "mtime": 1778379098.5313048,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7811952
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_JL8B.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_JL8B.docx",
+    "sha256": "99442956595f7edf8c535dced9412052b6d09d079c96967bc7c39458ef24f3c6",
+    "size": 1658,
+    "mtime": 1778379098.1736193,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7813501
+  },
+  "/home/bitslayer/standardnmit-backup/protected/patient_records.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/patient_records.csv",
+    "sha256": "8d9c499c5c23e76865a517eb79b9906e5a7b992b3f8af692875ae3993d4db85c",
+    "size": 721,
+    "mtime": 1778315722.0074704,
+    "mode": 33204,
+    "backed_up_at": 1778380955.783128
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Budget_2024_MT9B.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Budget_2024_MT9B.txt",
+    "sha256": "76f671305725166b81be2a7181fb233040cdc3a318ea3eb7c670117cca7aef1b",
+    "size": 493,
+    "mtime": 1778379001.9125652,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7846804
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_VTM3.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_VTM3.txt",
+    "sha256": "162faf8c284f9b995a64123e3fa769995105891445342efca47507050b53da35",
+    "size": 858,
+    "mtime": 1778379001.5546374,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7862344
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Invoice_B3HU.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Invoice_B3HU.csv",
+    "sha256": "63d389b946a87ed248f0a7c38ea6a444610c8ef314a81c78823e39daefc81b0c",
+    "size": 1561,
+    "mtime": 1778379001.6620846,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7865064
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_T1FQ.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_T1FQ.docx",
+    "sha256": "ae0a9973968c9363412d199e0dad1d3ccad79d94c114cc15d30fc1b5853d6476",
+    "size": 3787,
+    "mtime": 1778379098.1732252,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7872665
+  },
+  "/home/bitslayer/standardnmit-backup/protected/employee_data.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/employee_data.csv",
+    "sha256": "4182f931da94a6009a859e090a16c17877ac07f85c76b3e715f28485a59b8f04",
+    "size": 215,
+    "mtime": 1778315722.0070324,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7905273
+  },
+  "/home/bitslayer/standardnmit-backup/protected/project_roadmap.md": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/project_roadmap.md",
+    "sha256": "62af5f5b421d20d76c3053007ba0d1ba67f1c319881e16d8b36e413c7efb58d3",
+    "size": 818,
+    "mtime": 1778315722.0075595,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7908425
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Employee_Records_A3D7.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Employee_Records_A3D7.csv",
+    "sha256": "d2e171b47546ebc6628d16e25c6d8fc3da604890f6a4333b1c380e65c21c783a",
+    "size": 1039,
+    "mtime": 1778379001.3301764,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7918966
+  },
+  "/home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt.LOCKED": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/quarterly_budget.xlsx.txt.LOCKED",
+    "sha256": "6a0116975c7d5ed5635a73850df7e9521f49eda40af4ea6685be849186848c80",
+    "size": 960,
+    "mtime": 1778315722.0040784,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7934053
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_H4F4.csv": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Payroll_Summary_H4F4.csv",
+    "sha256": "1774fd778bfe6052d02d0f47b768f81f587f42506ef05da7a4704caeaecf77c7",
+    "size": 1006,
+    "mtime": 1778379053.070504,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7944996
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Employee_Records_D5FG.xlsx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Employee_Records_D5FG.xlsx",
+    "sha256": "640c31671a77489fe23f119615cb4645d7602bcd4bb0da3e77bbfc076e93cb82",
+    "size": 1284,
+    "mtime": 1778379053.0685198,
+    "mode": 33204,
+    "backed_up_at": 1778380955.796127
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_QISG.pdf": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Tax_Returns_QISG.pdf",
+    "sha256": "203ec1f2a99e1937de4085ef3e4c58081d6b61b1e2fc61e2be68df881cf7599e",
+    "size": 2264,
+    "mtime": 1778379001.3275366,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7970207
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Client_List_X7WG.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Client_List_X7WG.txt",
+    "sha256": "35e1c0493764a47de04793db317e7caa6acc2acbea0ec825e4a5a7302292b013",
+    "size": 479,
+    "mtime": 1778379098.5318596,
+    "mode": 33204,
+    "backed_up_at": 1778380955.7983465
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Invoice_RKZ7.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Invoice_RKZ7.docx",
+    "sha256": "aa4be8cbbc8155b3f8e7e597f1e249537c4a1524483c70b05ce4bb95d69ac1c0",
+    "size": 3984,
+    "mtime": 1778379001.555457,
+    "mode": 33204,
+    "backed_up_at": 1778380955.801122
+  },
+  "/home/bitslayer/standardnmit-backup/protected/Client_List_0VCB.docx": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/Client_List_0VCB.docx",
+    "sha256": "14da01b46d0bb543998e9851b5748e9651d43b5a34274a39be33b5a85d63e264",
+    "size": 1897,
+    "mtime": 1778379078.3639636,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8023074
+  },
+  "/home/bitslayer/standardnmit-backup/protected/encrypted_data.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/encrypted_data.bin",
+    "sha256": "badca0ff31aa3282d25e9fa45a70d6b215ebddeb15a09b7f7486f75f1e98b2b2",
+    "size": 8192,
+    "mtime": 1778315722.008037,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8024747
+  },
+  "/home/bitslayer/standardnmit-backup/protected/project_roadmap.md.LOCKED": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/project_roadmap.md.LOCKED",
+    "sha256": "390842cad7291432fe5d72a061f148666fda96c97416511068f628562385c916",
+    "size": 910,
+    "mtime": 1778315722.0056884,
+    "mode": 33204,
+    "backed_up_at": 1778380955.804974
+  },
+  "/home/bitslayer/standardnmit-backup/protected/patient_records.csv.LOCKED": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/patient_records.csv.LOCKED",
+    "sha256": "d4b3ecea8e7203d9cdf1abef70be216112d002e355e9b89fa8d24973aecbb4b4",
+    "size": 813,
+    "mtime": 1778315722.0042453,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8052776
+  },
+  "/home/bitslayer/standardnmit-backup/protected/financial_report.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/financial_report.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "mtime": 1778315722.006063,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8069406
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/revil_payload.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/revil_payload.bin",
+    "sha256": "b257ed09ca1e45f3ae5de82cbdabeb05a2e96e8af37d07ab6489e02f22d43088",
+    "size": 1125,
+    "mtime": 1778315722.0065742,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8093596
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/lockbit_payload.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/lockbit_payload.bin",
+    "sha256": "2e23f2250ed3babe70171bdde39664455c3e6fdf1bf7b9652b1357de239c4c8b",
+    "size": 591,
+    "mtime": 1778315722.0062175,
+    "mode": 33204,
+    "backed_up_at": 1778380955.810972
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/packed_malware.exe": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/packed_malware.exe",
+    "sha256": "2ffcd15ab5723cdba819ab90cec755cbe4d4c8149e3c56f982e87bc7997f9c22",
+    "size": 2125,
+    "mtime": 1778315722.0067523,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8115258
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/wannacry_payload.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/wannacry_payload.bin",
+    "sha256": "36182058b8b9aceab37b9af97cc88f715e0213bdc7985c0db3890fef305a4194",
+    "size": 2148,
+    "mtime": 1778315722.0063539,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8126204
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/clean_document.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/clean_document.txt",
+    "sha256": "34e1eb1db5a45f0c598a5ff72ba57cf42c6fd52cc12461967a5ef1bdf7e10c88",
+    "size": 1040,
+    "mtime": 1778315722.0068483,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8130398
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/polyglot_dropper.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/polyglot_dropper.bin",
+    "sha256": "e773c23e13b0ebcf37a9fcfa86cac99ebb6b6bcae167516adaea3d9381a82ad9",
+    "size": 569,
+    "mtime": 1778315722.006937,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8156114
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_test_pe/test.exe": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_test_pe/test.exe",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "mtime": 1778315722.007209,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8171995
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_attack_demo/ransom_note.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_attack_demo/ransom_note.txt",
+    "sha256": "4165eeeb6dda206fd2223cc446cebb5a58cbfb3790ad754e9d48b3c7404af47d",
+    "size": 280,
+    "mtime": 1778315722.006663,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8173995
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_test_pe/poly.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_test_pe/poly.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "mtime": 1778315722.0070324,
+    "mode": 33204,
+    "backed_up_at": 1778380955.8186681
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_test_pe/lb.bin": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_test_pe/lb.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "mtime": 1778315722.007209,
+    "mode": 33204,
+    "backed_up_at": 1778380955.820079
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_14.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_14.txt",
+    "sha256": "dad90b8b12df070dc61df81a5b55fb72c629f91fb189bbd7928309045a5fcca8",
+    "size": 249,
+    "mtime": 1778384301.3476288,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6368814
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_12.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_12.txt",
+    "sha256": "2b6a64c2b61ad27a8be1a2fccea3fd75e01581695ef4d273ef2cf66a6a98fc07",
+    "size": 248,
+    "mtime": 1778384301.3356287,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6376262
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_20.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_20.txt",
+    "sha256": "bd498ff33b5f2bb46bad19257baee365bb226b3e7bae8dee56ad30e3299dfdbc",
+    "size": 249,
+    "mtime": 1778384301.3856285,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6385891
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_11.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_11.txt",
+    "sha256": "0e091e269bf35ac512ac9b17032291cc083525ce79abcabcc52756b0db5084b4",
+    "size": 248,
+    "mtime": 1778384301.3306289,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6384428
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_10.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_10.txt",
+    "sha256": "b26917d19a7626a04e7368f6a5ee1d50dfe448337a96143ec1a5d5807a1febaa",
+    "size": 249,
+    "mtime": 1778384301.323629,
+    "mode": 33204,
+    "backed_up_at": 1778384341.638661
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_18.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_18.txt",
+    "sha256": "99404113890bb23d106114218f573d33da07e8a51f1ff9b2e8fdac88503c50a1",
+    "size": 248,
+    "mtime": 1778384301.3716285,
+    "mode": 33204,
+    "backed_up_at": 1778384341.64237
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_05.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_05.txt",
+    "sha256": "141d59249a14bf3b32f637be6b5c8dfdceefa8132338d8ed1d9c70d0063d42e7",
+    "size": 249,
+    "mtime": 1778384301.2926292,
+    "mode": 33204,
+    "backed_up_at": 1778384341.643021
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_08.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_08.txt",
+    "sha256": "0dd1085ce5b0259a016f646ebf3d2067e5f162d9cc8b8a86486f1b442f6443f3",
+    "size": 249,
+    "mtime": 1778384301.3106291,
+    "mode": 33204,
+    "backed_up_at": 1778384341.643668
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_17.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_17.txt",
+    "sha256": "84b3e30f9fb0c840b5d724c01c911a8d240eb877aecc04717f49e44724e29265",
+    "size": 249,
+    "mtime": 1778384301.3656285,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6445394
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_06.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_06.txt",
+    "sha256": "b67ad478460715c77f2226e1ffc7d66ad9df1868a307c1c4e9ffd2461f1d2fed",
+    "size": 248,
+    "mtime": 1778384301.2996292,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6452663
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_01.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_01.txt",
+    "sha256": "9e34f87403b314fc104ad414b58b2566da6062d9e879d78126a268265d93b7c6",
+    "size": 249,
+    "mtime": 1778384301.2666295,
+    "mode": 33204,
+    "backed_up_at": 1778384341.645983
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_07.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_07.txt",
+    "sha256": "5f9b2c2e2ee1fcea68997c9e7b6dcb88c627df3d9fa90807a878f64c6d0f3f95",
+    "size": 248,
+    "mtime": 1778384301.304629,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6469016
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_19.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_19.txt",
+    "sha256": "fb0daff34c647b015de204efefca077123561a807e20a78495c1af08b3a5bd93",
+    "size": 248,
+    "mtime": 1778384301.3776286,
+    "mode": 33204,
+    "backed_up_at": 1778384341.646998
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_16.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_16.txt",
+    "sha256": "99470c93a55c7ac7dc89091463ed7f48c5060d94902e8a99fe652d3bdc0870f1",
+    "size": 249,
+    "mtime": 1778384301.3586287,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6482124
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_02.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_02.txt",
+    "sha256": "021528ba1c553ebe45b1fa419496b1d8dbdcea168ded3a752d4d8c6bbfa0a5ae",
+    "size": 248,
+    "mtime": 1778384301.2716293,
+    "mode": 33204,
+    "backed_up_at": 1778384341.648922
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_09.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_09.txt",
+    "sha256": "04979627e36cdd02c118128f19f09c599859ae15712223255e580227ba3c6151",
+    "size": 249,
+    "mtime": 1778384301.316629,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6506026
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_15.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_15.txt",
+    "sha256": "65bd9ea2baa1b5d662ffc4bc88285088cf755d4879ac80d110bb3ff318ac332b",
+    "size": 248,
+    "mtime": 1778384301.3536286,
+    "mode": 33204,
+    "backed_up_at": 1778384341.650849
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_03.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_03.txt",
+    "sha256": "2686a927fac69298ff7f618cc05cd586085bdceab3a26b93ce97ca68ce200e1a",
+    "size": 249,
+    "mtime": 1778384301.2776294,
+    "mode": 33204,
+    "backed_up_at": 1778384341.651511
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_13.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_13.txt",
+    "sha256": "d6b4561f8f50a83662220ae9ae550d879449323efd159e16cbfb1f044a97a39f",
+    "size": 249,
+    "mtime": 1778384301.3416288,
+    "mode": 33204,
+    "backed_up_at": 1778384341.652318
+  },
+  "/home/bitslayer/standardnmit-backup/protected/_demo/document_04.txt": {
+    "file_path": "/home/bitslayer/standardnmit-backup/protected/_demo/document_04.txt",
+    "sha256": "f45b2b6dc59df70a882745b7cf4c878ea9ce9628fae7a7b87fe29bf7a31c8fe6",
+    "size": 248,
+    "mtime": 1778384301.2856293,
+    "mode": 33204,
+    "backed_up_at": 1778384341.6528094
+  }
+}
